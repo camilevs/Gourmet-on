@@ -8,7 +8,7 @@ Landing page para o app de delivery **GourmetOn**, desenvolvida como entrega do 
 |------|-----|
 | **React 18** | Componentização da UI |
 | **Vite 5** | Build tool e dev server |
-| **Tailwind CSS 3** | Estilização utilitária |
+| **Tailwind CSS** | Estilização utilitária |
 | **Fetch API** | Requisições assíncronas |
 | **TheMealDB API** | Dados de pratos em tempo real |
 
